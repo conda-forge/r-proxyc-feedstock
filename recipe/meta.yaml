@@ -3,7 +3,7 @@
 
 package:
   name: r-proxyc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7d66680e32a5f8e4aa55c8507cb7dd42da726af1e9e809b2d119ca54a1afd586
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
